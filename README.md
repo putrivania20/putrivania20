@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+- 🌱 I’m currently learning Gender Neutral
+- 😄 Pronouns: Him
+
+
+<p align="left">
+<a href="https://github.com/putrivania20">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=putrivania20&layout=compact&langs_count=8&theme=algolia&hide=html,jupyter%20notebook,shaderlab"/>
+</a>
+</p>
+
 <!--
 **putrivania20/putrivania20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
