@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-- 🌱 I’m currently learning Gender Neutral
-- 😄 Pronouns: Him
+- 🌱 I’m currently learning Data
+- 😄 Pronouns: Her
 
 
 <p align="left">
